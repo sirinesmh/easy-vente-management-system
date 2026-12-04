@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox fx:id="baseContainer" alignment="TOP_CENTER" maxHeight="1.7976931348623157E308" maxWidth="-Infinity" minWidth="-Infinity" prefWidth="260.0" spacing="10.0" styleClass="baseContainer" stylesheets="@../StyleSheet/evoBannerStyleSheet.css" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.evodzprojet.Controllers.MouleCommVisualController">
+   <children>
+      <Text fx:id="nomCommMoule" strokeType="OUTSIDE" strokeWidth="0.0" text="Nom  commercial">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="18.0" />
+         </font>
+         <VBox.margin>
+            <Insets top="20.0" />
+         </VBox.margin>
+      </Text>
+      <Text fx:id="wilayaComm" fill="#7c7575" strokeType="OUTSIDE" strokeWidth="0.0" text="Wilaya" />
+      <Separator prefWidth="200.0" />
+      <ScrollPane prefHeight="265.0" prefWidth="223.0" VBox.vgrow="ALWAYS">
+         <padding>
+            <Insets bottom="10.0" />
+         </padding>
+         <content>
+            <VBox fx:id="vboxMoulComm" alignment="CENTER" maxWidth="-Infinity" minWidth="-Infinity" prefWidth="218.0" />
+         </content>
+      </ScrollPane>
+   </children>
+   <padding>
+      <Insets left="10.0" right="10.0" />
+   </padding>
+</VBox>

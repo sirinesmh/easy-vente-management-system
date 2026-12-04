@@ -1,0 +1,36 @@
+.VBox{
+    -fx-background-color: linear-gradient(to top right, #ffffff,  #6b47d1);
+}
+.HBox{
+-fx-background-color: linear-gradient(to top right, #ffffff,  #6b47d1);
+}
+
+.baseContainer {
+  -fx-background-color: #ffffff;
+  -fx-background-radius: 10;
+
+}
+
+.baseContainer:hover {
+  -fx-background-color: #dae7f3;
+}
+
+.scroll-pane{
+   -fx-background-color:transparent;
+}
+
+.scroll-pane .viewport {
+       -fx-background-color: transparent;
+}
+
+.imageUtilisateur {
+    -fx-background-radius: 20;
+}
+
+.imageCompte {
+    -fx-background-radius: 20;
+}
+
+.choice-box-popup {
+    -fx-font-size : 16px Arial;
+}

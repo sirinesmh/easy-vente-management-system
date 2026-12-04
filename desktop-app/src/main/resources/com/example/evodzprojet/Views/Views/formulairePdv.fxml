@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import com.jfoenix.controls.JFXRadioButton?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<VBox alignment="CENTER_LEFT" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="416.0" prefWidth="555.0" spacing="10.0" xmlns="http://javafx.com/javafx/18" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.evodzprojet.Controllers.FormulairePdvController">
+   <children>
+      <HBox prefHeight="100.0" prefWidth="543.0" spacing="10.0">
+         <children>
+            <ImageView fitHeight="94.0" fitWidth="128.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../icons/ic_user_light.png" />
+               </image>
+            </ImageView>
+            <VBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="456.0" spacing="10.0">
+               <children>
+                  <TextField fx:id="idPdvInPut" promptText="ID PDV" />
+                  <TextField fx:id="nomPdvInPut" promptText="Nom" />
+                  <HBox prefHeight="100.0" prefWidth="200.0" spacing="10.0">
+                     <children>
+                        <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Statut" />
+                        <JFXRadioButton fx:id="statutActif" text="Actif">
+                           <unSelectedColor>
+                              <Color red="0.3552631437778473" green="0.3552631437778473" blue="0.3552631437778473" />
+                           </unSelectedColor>
+                        </JFXRadioButton>
+                        <JFXRadioButton fx:id="statutInactif" text="Inactif">
+                           <selectedColor>
+                              <Color red="0.8552631735801697" green="0.015838205814361572" blue="0.015838205814361572" />
+                           </selectedColor>
+                        </JFXRadioButton>
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+         </children>
+      </HBox>
+      <TextField fx:id="numPdvInPut" promptText="Numéro de téléphone" />
+      <TextField fx:id="wilayaPdvInPut" promptText="Wilaya" />
+      <TextField fx:id="communePdvInPut" promptText="Commune" />
+      <HBox alignment="CENTER_LEFT" prefHeight="42.0" prefWidth="515.0" spacing="20.0">
+         <children>
+            <TextField fx:id="longitudePdvInPut" prefHeight="25.0" prefWidth="220.0" promptText="Longitude" />
+            <TextField fx:id="latitudePdvInPut" prefHeight="25.0" prefWidth="220.0" promptText="Latitude" />
+            <JFXButton fx:id="buttonGpsPdv" alignment="CENTER" buttonType="RAISED" contentDisplay="CENTER" onMouseClicked="#mapClicked" prefHeight="30.0" prefWidth="30.0" style="-fx-background-color: #ffffff; -fx-background-radius: 15;">
+               <font>
+                  <Font size="1.0" />
+               </font>
+               <graphic>
+                  <ImageView fitHeight="21.0" fitWidth="22.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../icons/icons8-google-maps-48.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+            </JFXButton>
+         </children>
+      </HBox>
+      <ChoiceBox fx:id="journesPdvInPut" prefHeight="25.0" prefWidth="544.0" />
+      <ChoiceBox fx:id="commPdvInPut" prefHeight="25.0" prefWidth="530.0" />
+      <HBox alignment="CENTER_RIGHT" prefHeight="46.0" prefWidth="515.0" spacing="20.0">
+         <children>
+            <JFXButton fx:id="buttonAnnulerPdv" buttonType="RAISED" onAction="#annulerPdvClicked" prefHeight="29.0" prefWidth="73.0" ripplerFill="#70137c" style="-fx-background-color: #ffffff;" text="Annuler">
+               <font>
+                  <Font name="Arial Rounded MT Bold" size="12.0" />
+               </font>
+            </JFXButton>
+            <JFXButton fx:id="buttonAjoutPdv" buttonType="RAISED" onAction="#ajoutPdvClicked" prefHeight="29.0" prefWidth="73.0" ripplerFill="#8c1c9a" style="-fx-background-color: #ffffff;" text="Ajouter">
+               <font>
+                  <Font name="Arial Rounded MT Bold" size="12.0" />
+               </font>
+            </JFXButton>
+         </children>
+         <VBox.margin>
+            <Insets top="10.0" />
+         </VBox.margin>
+      </HBox>
+   </children>
+   <padding>
+      <Insets left="20.0" right="20.0" />
+   </padding>
+</VBox>
